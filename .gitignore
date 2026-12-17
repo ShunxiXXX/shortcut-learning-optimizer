@@ -1,0 +1,11 @@
+# personal notes, drafts and practice files
+play.py
+笔记.md
+邮件草稿.md
+full_run.log
+# figure copied from the paper (not my work)
+figures/paper_Fig2_middle.png
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
