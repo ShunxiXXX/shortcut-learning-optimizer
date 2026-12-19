@@ -11,7 +11,7 @@ cross-entropy toward the **l2 max-margin** classifier, and proposes margin-contr
 losses that encourage uniform margins instead.
 
 Here I re-run the linear example (Fig. 1 of the paper) and compare **plain gradient descent (GD)**
-with **Adam**, since the paper does not state which optimizer was used for this figure.
+with **Adam**.
 
 ## Setup
 
