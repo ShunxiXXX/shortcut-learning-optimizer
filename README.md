@@ -49,7 +49,7 @@ barely uses the shortcut. Adam stays close to the l_inf max-margin solution.
 **2. Across dimensions, Adam tracks the l_inf max-margin classifier, and GD follows the l2 trend.**
 (20,000 epochs, seed 1.)
 
-| d | 100–200 | 300 | 500 | 800 | 1200 |
+| d | 100-200 | 300 | 500 | 800 | 1200 |
 |---|---|---|---|---|---|
 | GD | 100% | 90.9% | 65.8% | 36.3% | 28.9% |
 | l2 max-margin | 100% | 100% | 91.7% | 53.2% | 38.3% |
